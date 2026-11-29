@@ -147,6 +147,7 @@ Migrations in `supabase/migrations/` run in order:
 | `008_rls_policies.sql` | Row Level Security policies |
 | `009_seed_fun_facts.sql` | 102 cultural fun facts |
 | `010_storage_rls.sql` | Storage bucket RLS |
+| `011_onboarding_fields.sql` | Onboarding columns on users table |
 
 Enable Supabase Realtime on the `journey_progress` and `users` tables in the Supabase dashboard.
 

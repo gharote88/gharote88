@@ -19,6 +19,7 @@ demo/
 │   ├── progress/         # Progress dashboard
 │   ├── quizzes/          # Quiz submission
 │   ├── auth/             # Parent-child account linking
+│   ├── tsconfig.json     # TypeScript config scoped to api/ only
 │   └── package.json
 ├── packages/
 │   ├── app/              # Mobile app (Expo / React Native)
@@ -79,7 +80,8 @@ src/
   App.tsx           # Root component with routing
   lib/supabase.ts   # Supabase client
   pages/            # All page components
-  components/       # BottomNav, OfflineBanner, Skeleton
+  components/       # BottomNav, OfflineBanner, Skeleton,
+                    #   TransitionOverlay, ErrorBoundary, PWAUpdateBanner
   hooks/            # useNotifications, useOfflineSync
   store/authStore.ts
 ```
@@ -104,6 +106,8 @@ src/
 007_seed_writing_characters.sql  # Devanagari stroke data
 008_rls_policies.sql          # Row Level Security
 009_seed_fun_facts.sql        # 102 cultural fun facts
+010_storage_rls.sql           # Storage bucket RLS
+011_onboarding_fields.sql     # Onboarding columns on users table
 ```
 
 ## Architecture Patterns

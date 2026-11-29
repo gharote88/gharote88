@@ -12,7 +12,7 @@ async function transcribeAudio(buffer: Buffer): Promise<string> {
     const res = await fetch(HF_API_URL, {
       method: 'POST',
       headers: { Authorization: `Bearer ${process.env.HF_API_TOKEN}`, 'Content-Type': 'audio/webm' },
-      body: buffer,
+      body: new Uint8Array(buffer),
       signal: AbortSignal.timeout(10_000),
     });
     if (!res.ok) throw new Error(`HF error: ${res.status}`);

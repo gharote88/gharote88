@@ -177,6 +177,11 @@ users
 ├── google_id: text (unique)
 ├── age: integer
 ├── under_13: boolean (replaces Firebase custom claim)
+├── gender: text ("male" | "female" | "nonbinary" | "prefer_not")
+├── native_language: text
+├── motivation: text ("family" | "culture" | "school" | "travel" | "fun")
+├── avatar_emoji: text
+├── onboarding_complete: boolean
 ├── role: text ("learner" | "parent")
 ├── parent_id: uuid (references users.id, optional)
 ├── total_xp: integer

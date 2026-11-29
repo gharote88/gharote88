@@ -17,7 +17,7 @@ async function transcribeWithHF(buffer: Buffer): Promise<TranscribeResult> {
   const response = await fetch(HF_API_URL, {
     method: 'POST',
     headers: { Authorization: `Bearer ${HF_TOKEN}`, 'Content-Type': 'audio/wav' },
-    body: buffer,
+    body: new Uint8Array(buffer),
     signal: AbortSignal.timeout(10_000),
   });
   if (!response.ok) throw new Error(`HF API error: ${response.status}`);
